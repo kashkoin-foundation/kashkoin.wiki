@@ -7,8 +7,8 @@ To make a JSON PRC request to your Kashkoin RPC Wallet you should use POST reque
  http://<service address>:<service port>/json_rpc
 ```
 Where: 
-* <service address> is an IP of Kashkoin RPC Wallet, if RPC Wallet is located on local machine it is either 127.0.0.1 or localhost,
-* <service port> is Kashkoin RPC Wallet port, by default it is binded to 8070 port, but it can be manually binded to any port you want, read more about this 
+** <service address> is an IP of Kashkoin RPC Wallet, if RPC Wallet is located on local machine it is either 127.0.0.1 or localhost,
+** <service port> is Kashkoin RPC Wallet port, by default it is binded to 8070 port, but it can be manually binded to any port you want, read more about this 
 
 
 ==Reset==
