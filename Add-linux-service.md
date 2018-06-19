@@ -70,7 +70,7 @@ sudo systemctl enable kashkoind.service
 sudo systemctl start kashkoind.service
 ```
 
-9. To check service status:
+8. To check service status:
 
 ```
 systemctl status kashkoind.service
