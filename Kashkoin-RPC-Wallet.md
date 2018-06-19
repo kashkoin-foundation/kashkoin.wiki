@@ -6,7 +6,9 @@ To start integration process you should first download Kashkoin RPC Wallet, you 
 
 You may also build RPC Wallet from source code: https://github.com/kashkoin-foundation/kashkoin/
 
-== Generate a new wallet ==
+== 
+Generate a new wallet 
+==
 
 To start using RPC wallet you must first generate a container. Container file is the only file that stores all data required to run your service. It contains user addresses and private keys required to operate them. Make sure to backup this file regularly.
 
