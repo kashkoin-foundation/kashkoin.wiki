@@ -59,3 +59,30 @@ SuccessExitStatus=143
 [Install]
 WantedBy=multi-user.target
 ```
+
+Do not forget to change address to your wallet!
+
+7. Run service:
+
+```
+sudo systemctl daemon-reload
+sudo systemctl enable kashkoind.service
+sudo systemctl start kashkoind.service
+```
+
+9. To check service status:
+
+```
+systemctl status kashkoind.service
+```
+
+```
+● kashkoind.service - kashkoind
+   Loaded: loaded (/etc/systemd/system/kashkoind.service; enabled; vendor preset: enabled)
+   Active: active (running) since Sun 2018-01-07 10:44:28 EET; 48min ago
+     Docs: http://kashkoin.ml
+ Main PID: 14788 (kashkoind)
+   CGroup: /system.slice/kashkoind.service
+           └─14788 /opt/kashkoin/kashkoind --data-dir=/opt/kashkoin/.kashkoin --log-file=/var/log/kashkoind --restricted-rpc --rpc-bi
+lines 1-7/7 (END)
+```
