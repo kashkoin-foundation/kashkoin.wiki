@@ -983,7 +983,7 @@ Input:
 |-
 | align="center" | fee
 | align="center" | Yes
-| Transaction fee. Minimal fee in Kashkoin network is .0001 KRB. This parameter should be specified in minimal available KHK units. For example, if your fee is .01 KHK, you should pass it as 10000000000
+| Transaction fee. Minimal fee in Kashkoin network is .0001 KHK. This parameter should be specified in minimal available KHK units. For example, if your fee is .01 KHK, you should pass it as 10000000000
 | align="center" | uint64
 | align="center" | 1000000
 |- 
