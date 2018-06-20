@@ -3,7 +3,7 @@ Welcome to the kashkoin wiki!
 
 ## Light Wallet
 
-It is possible to use wallet without blockchain, in remote mode it will be connected to the remote node. This allows to get fully functional wallet in minutes. Just select remote node in settings and restart wallet if you're using GUI, or run simplewallet from CLI suite with `--daemon-address` or `--daemon-host` & `--daemon-port`# # ##  flags. It is quite safe, the node can't steal your coins.
+It is possible to use wallet without blockchain, in remote mode it will be connected to the remote node. This allows to get fully functional wallet in minutes. Just select remote node in settings and restart wallet if you're using GUI, or run simplewallet from CLI suite with `--daemon-address` or `--daemon-host` & `--daemon-port`  flags. It is quite safe, the node can't steal your coins.
 
 If you choose `5.32.139.201` you will be connected to official 'masternode' running by community members. The list of awailable masternodes is available soon.
 
