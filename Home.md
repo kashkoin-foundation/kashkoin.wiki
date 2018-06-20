@@ -9,26 +9,26 @@ If you choose `5.32.139.201` you will be connected to official 'masternode' runn
 
 ## Masternodes
 
-Cryptonote coin's wallets can operate through remote daemon without downloading blockchain. It allows to start working quickly when needed. It is quite safe as remote daemon can't steal your coins, running own node is more secure of course. To work through remote daemon in simplewallet you need to specify remote daemon's address with flag for example --daemon-address=136.243.158.27:32348, in GUI you can just select remote node in settings or add custom one. But these remote nodes are not rewarded anyhow in any CN coin. Only in Karbowanec such remote nodes are rewarded for their service. We call them Masternodes because this term is well known.
+Cryptonote coin's wallets can operate through remote daemon without downloading blockchain. It allows to start working quickly when needed. It is quite safe as remote daemon can't steal your coins, running own node is more secure of course. To work through remote daemon in simplewallet you need to specify remote daemon's address with flag for example `--daemon-address=5.32.139.201:30965`, in GUI you can just select remote node in settings or add custom one. But these remote nodes are not rewarded anyhow in any CN coin. Only in Kashkoin such remote nodes are rewarded for their service. We call them Masternodes because this term is well known.
 
-So, basically, Masternode it is the CLI Karbowanec daemon running on a machine with open port which allows to connect to it for such light wallets and, most important, mobile wallets in the future. Karbowanec wallets, connected to Masternode, are paying small fees to that node when are sending transactions through it. These fees are supposed to help to cover the costs of operating Karbowanec nodes.
+So, basically, Masternode it is the CLI Kashkoin daemon running on a machine with open port which allows to connect to it for such light wallets and, most important, mobile wallets in the future. Kashkoin wallets, connected to Masternode, are paying small fees to that node when are sending transactions through it. These fees are supposed to help to cover the costs of operating Kashkoin nodes.
 
-These Masternodes are providing service necessary for mobile wallets, and besides are helping to maintain and enlarge Karbowanec network. We have plans no incentivize such nodes even more in the future.
+These Masternodes are providing service necessary for mobile wallets, and besides are helping to maintain and enlarge Kashkoin network. We have plans no incentivize such nodes even more in the future.
 
-To start own Karbowanec masternode all is needed is just a machine with static IP and open port. Machine should have enough CPU power to handle load when parsing blockchain for connected wallets, it can be even spare PC at home. On such machine you can run karbowanec daemon specifying a wallet address where fees would go like this:
+To start own Kashkoin masternode all is needed is just a machine with static IP and open port. Machine should have enough CPU power to handle load when parsing blockchain for connected wallets, it can be even spare PC at home. On such machine you can run Kashkoin daemon specifying a wallet address where fees would go like this:
 
-./karbowanecd --restricted-rpc --enable-cors=*  --enable-blockchain-indexes --rpc-bind-ip=0.0.0.0 --rpc-bind-port=32348
- --fee-address=KaqCQAbx3BSKKv7ED98oQP9QSP3igqgo47hPYZ8q6KZyUY6GnDaQkh9WbVR4DxvmCq8mZcKPg3wfWFJQ5CsyrxPqKcXC3rx
+`./Kashkoind --restricted-rpc --enable-cors=*  --enable-blockchain-indexes --rpc-bind-ip=0.0.0.0 --rpc-bind-port=30965`
+ `--fee-address=jkhkdpe4fbJGzxJ48YJJG7C5wMg8q8QzgL2gRB6ScBRASQr3SJDaRXBHjGBVRkiLHohK97Jz6U5n6C8pg7uunDKt5wRRvULHEX`
 
 You can specify any wallet address, it can be your GUI wallet address, even paper wallet. This is the wallet where you will receive fees.
 
 You need to make sure your port is open and not blocked by firewall. If you are running it at home behind router you need to do port forwarding.
 
-If you have PC at home constantly running with fast connection and static IP and want to operate such Masternode to help Karbowaec network, run daemon as in example and send me you IP so I can add it do default nodes list.
+If you have PC at home constantly running with fast connection and static IP and want to operate such Masternode to help Kashkoin network, run daemon as in example and send me you IP so I can add it do default nodes list.
 
-You can check if your node is running opening its IP in browser like this http://185.51.246.81:32348/feeaddress and you should see something like this {"fee_address":"KhjM2KE6CXnDqERpSQckdgaT1VcpPuqxKavZwLxYwtqs4j3eWCVE9MtEV4xxdQVp13V4NYMRWbQqYG9jRw5XNkRUKLjfHwR","status":"OK"} with your wallet address where fees should go.
+You can check if your node is running opening its IP in browser like this http://5.32.139.201:30965/feeaddress and you should see something like this `{"fee_address":"jkhkdpe4fbJGzxJ48YJJG7C5wMg8q8QzgL2gRB6ScBRASQr3SJDaRXBHjGBVRkiLHohK97Jz6U5n6C8pg7uunDKt5wRRvULHEX","status":"OK"}` with your wallet address where fees should go.
 
-You can also run Masternode on VPS with dedicated domain and publish here with description so people can add your node manually if they prefer it. It is not recommended to run node on VPS now specially for Karbowanec, do it only when you already have spare VPS and it is idling.
+You can also run Masternode on VPS with dedicated domain and publish here with description so people can add your node manually if they prefer it. It is not recommended to run node on VPS now specially for Kashkoin, do it only when you already have spare VPS and it is idling.
 
 For now, do not expect yet to earn a lot of fees because there is very low usage of such remote nodes. 
 
